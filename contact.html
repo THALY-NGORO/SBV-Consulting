@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - SBV Consulting</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        .hero-bg {
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.9) 0%, rgba(5, 150, 105, 0.9) 100%);
+        }
+        .nav-link:hover {
+            box-shadow: 0 4px 6px -1px rgba(5, 150, 105, 0.3), 0 2px 4px -1px rgba(5, 150, 105, 0.1);
+        }
+        .contact-card {
+            transition: all 0.3s ease;
+        }
+        .contact-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <img src="img/logo.png" alt="SBV Consulting Logo" class="h-12 w-auto">
+                    <span class="ml-3 text-xl font-bold text-green-600">SBV Consulting</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="index.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">Accueil</a>
+                        <a href="apropos.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">À propos</a>
+                        <a href="expertises.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">Expertises</a>
+                        <a href="clients.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">Clients</a>
+                        <a href="realisations.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">Réalisations</a>
+                        <a href="contact.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-green-600 bg-green-50">Contact</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-600 hover:text-green-600 hover:bg-green-50 focus:outline-none" aria-label="Ouvrir le menu de navigation" title="Menu">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="relative text-white overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="img/handshake_lobby.5c6cda63.jpg" alt="Contactez-nous - SBV Consulting" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-green-900 bg-opacity-70"></div>
+        </div>
+        <div class="relative z-10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+                <div class="text-center">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6">Contactez-nous</h1>
+                    <p class="text-xl mb-8 max-w-3xl mx-auto">
+                        Prêt à démarrer votre projet ? Notre équipe d'experts vous accompagne vers l'excellence énergétique et environnementale.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+        <div class="grid lg:grid-cols-2 gap-16">
+            <!-- Contact Information -->
+            <div>
+                <h2 class="text-3xl font-bold text-gray-900 mb-8">Informations de Contact</h2>
+                
+                <div class="space-y-8">
+                    <div class="contact-card bg-white p-6 rounded-xl shadow-md border border-gray-100">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 h-14 w-14 rounded-full bg-green-100 flex items-center justify-center">
+                                <i data-feather="map-pin" class="text-green-600 w-6 h-6"></i>
+                            </div>
+                            <div class="ml-6">
+                                <h3 class="text-xl font-semibold text-gray-900 mb-2">📍 Notre Adresse</h3>
+                                <p class="text-gray-600 text-lg">
+                                    11 Rue Mandou, Base Industrielle<br>
+                                    Pointe-Noire, République du Congo
+                                </p>
+                                <p class="text-sm text-gray-500 mt-2">Siège social et bureau principal</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card bg-white p-6 rounded-xl shadow-md border border-gray-100">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 h-14 w-14 rounded-full bg-blue-100 flex items-center justify-center">
+                                <i data-feather="mail" class="text-blue-600 w-6 h-6"></i>
+                            </div>
+                            <div class="ml-6">
+                                <h3 class="text-xl font-semibold text-gray-900 mb-2">✉️ Email</h3>
+                                <p class="text-gray-600 text-lg">
+                                    <a href="mailto:contact@sbv-consulting.cg" class="text-blue-600 hover:text-blue-700 font-medium">
+                                        contact@sbv-consulting.cg
+                                    </a>
+                                </p>
+                                <p class="text-sm text-gray-500 mt-2">Réponse sous 24h ouvrées</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card bg-white p-6 rounded-xl shadow-md border border-gray-100">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 h-14 w-14 rounded-full bg-orange-100 flex items-center justify-center">
+                                <i data-feather="clock" class="text-orange-600 w-6 h-6"></i>
+                            </div>
+                            <div class="ml-6">
+                                <h3 class="text-xl font-semibold text-gray-900 mb-2">🕒 Horaires d'Ouverture</h3>
+                                <div class="text-gray-600 space-y-2">
+                                    <div class="flex justify-between">
+                                        <span class="font-medium">Lundi → Vendredi :</span>
+                                        <span>08h30 – 18h30</span>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span class="font-medium">Samedi :</span>
+                                        <span>09h00 – 13h00</span>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span class="font-medium">Dimanche :</span>
+                                        <span class="text-red-600">Fermé</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="mt-12">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Actions Rapides</h3>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <a href="tel:+242000000000" class="flex items-center justify-center p-4 bg-green-600 text-white rounded-lg hover:bg-green-700 transition duration-300">
+                            <i data-feather="phone" class="mr-3"></i>
+                            Appeler maintenant
+                        </a>
+                        <a href="mailto:contact@sbv-consulting.cg" class="flex items-center justify-center p-4 border-2 border-green-600 text-green-600 rounded-lg hover:bg-green-600 hover:text-white transition duration-300">
+                            <i data-feather="mail" class="mr-3"></i>
+                            Envoyer un email
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Contact Form -->
+            <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-100">
+                <h3 class="text-2xl font-bold text-gray-900 mb-6">Envoyez-nous un Message</h3>
+                <p class="text-gray-600 mb-8">
+                    Décrivez votre projet et nous vous recontacterons rapidement avec une proposition personnalisée.
+                </p>
+                
+                <form class="space-y-6" id="contactForm">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="nom" class="block text-sm font-medium text-gray-700 mb-2">Nom *</label>
+                            <input type="text" id="nom" name="nom" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-green-500 transition duration-200">
+                        </div>
+                        <div>
+                            <label for="prenom" class="block text-sm font-medium text-gray-700 mb-2">Prénom *</label>
+                            <input type="text" id="prenom" name="prenom" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-green-500 transition duration-200">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email *</label>
+                        <input type="email" id="email" name="email" required 
+                               class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-green-500 transition duration-200">
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="entreprise" class="block text-sm font-medium text-gray-700 mb-2">Entreprise</label>
+                            <input type="text" id="entreprise" name="entreprise" 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-green-500 transition duration-200">
+                        </div>
+                        <div>
+                            <label for="telephone" class="block text-sm font-medium text-gray-700 mb-2">Téléphone</label>
+                            <input type="tel" id="telephone" name="telephone" 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-green-500 transition duration-200">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label for="service" class="block text-sm font-medium text-gray-700 mb-2">Service d'Intérêt *</label>
+                        <select id="service" name="service" required 
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-green-500 transition duration-200">
+                            <option value="">Sélectionnez un service</option>
+                            <option value="etudes">🔍 Études diverses</option>
+                            <option value="formation">🎓 Formation</option>
+                            <option value="lobbying">🏛️ Lobbying & Assistance</option>
+                            <option value="communication">📢 Communication</option>
+                            <option value="audit">📊 Audit énergétique</option>
+                            <option value="rse">🌱 Accompagnement RSE</option>
+                            <option value="autre">💡 Autre projet</option>
+                        </select>
+                    </div>
+                    
+                    <div>
+                        <label for="budget" class="block text-sm font-medium text-gray-700 mb-2">Budget Estimé</label>
+                        <select id="budget" name="budget" 
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-green-500 transition duration-200">
+                            <option value="">Sélectionnez une fourchette</option>
+                            <option value="moins-5k">Moins de 5 000 €</option>
+                            <option value="5k-15k">5 000 € - 15 000 €</option>
+                            <option value="15k-50k">15 000 € - 50 000 €</option>
+                            <option value="plus-50k">Plus de 50 000 €</option>
+                            <option value="a-definir">À définir ensemble</option>
+                        </select>
+                    </div>
+                    
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Description du Projet *</label>
+                        <textarea id="message" name="message" rows="5" required 
+                                  class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-green-500 transition duration-200" 
+                                  placeholder="Décrivez votre projet, vos objectifs, vos contraintes et vos attentes..."></textarea>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <input type="checkbox" id="rgpd" name="rgpd" required 
+                               class="mt-1 h-4 w-4 text-green-600 focus:ring-green-500 border-gray-300 rounded">
+                        <label for="rgpd" class="ml-3 text-sm text-gray-600">
+                            J'accepte que mes données soient utilisées pour me recontacter concernant ma demande. *
+                        </label>
+                    </div>
+                    
+                    <button type="submit" 
+                            class="w-full bg-green-600 text-white px-6 py-4 rounded-lg font-medium text-lg hover:bg-green-700 transition duration-300 flex items-center justify-center">
+                        <i data-feather="send" class="mr-3"></i>
+                        Envoyer ma Demande
+                    </button>
+                </form>
+                
+                <div class="mt-6 p-4 bg-green-50 rounded-lg">
+                    <div class="flex items-center">
+                        <i data-feather="info" class="text-green-600 mr-3"></i>
+                        <p class="text-sm text-green-800">
+                            <strong>Engagement :</strong> Nous vous répondrons sous 24h ouvrées avec une première analyse de votre projet.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Why Choose Us -->
+    <div class="bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Pourquoi Nous Choisir ?</h2>
+                <div class="w-20 h-1 bg-green-500 mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="award" class="text-green-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Expertise Reconnue</h3>
+                    <p class="text-gray-600">Plus de 6 ans d'expérience et une équipe d'experts certifiés dans l'énergie et l'environnement.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="clock" class="text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Réactivité</h3>
+                    <p class="text-gray-600">Réponse rapide à vos demandes et accompagnement personnalisé tout au long de votre projet.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="map" class="text-purple-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Connaissance Locale</h3>
+                    <p class="text-gray-600">Parfaite connaissance du contexte congolais et des enjeux locaux en énergie et environnement.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">SBV Consulting</h3>
+                    <p class="text-gray-400">Cabinet privé national spécialisé dans l'Énergie & l'Environnement.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Navigation</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white">Accueil</a></li>
+                        <li><a href="apropos.html" class="text-gray-400 hover:text-white">À propos</a></li>
+                        <li><a href="expertises.html" class="text-gray-400 hover:text-white">Expertises</a></li>
+                        <li><a href="clients.html" class="text-gray-400 hover:text-white">Clients</a></li>
+                        <li><a href="realisations.html" class="text-gray-400 hover:text-white">Réalisations</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Services</h3>
+                    <ul class="space-y-2">
+                        <li><a href="expertises.html" class="text-gray-400 hover:text-white">Études d'impact</a></li>
+                        <li><a href="expertises.html" class="text-gray-400 hover:text-white">Formation</a></li>
+                        <li><a href="expertises.html" class="text-gray-400 hover:text-white">Lobbying</a></li>
+                        <li><a href="expertises.html" class="text-gray-400 hover:text-white">Communication</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Réseaux sociaux</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white" title="Facebook">
+                            <i data-feather="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white" title="Twitter">
+                            <i data-feather="twitter" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white" title="LinkedIn">
+                            <i data-feather="linkedin" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white" title="Instagram">
+                            <i data-feather="instagram" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>© 2023 SBV Consulting. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+
+        // Form submission handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Simple form validation feedback
+            const submitBtn = this.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            
+            submitBtn.innerHTML = '<i data-feather="loader" class="mr-3 animate-spin"></i>Envoi en cours...';
+            submitBtn.disabled = true;
+            
+            // Simulate form submission
+            setTimeout(() => {
+                submitBtn.innerHTML = '<i data-feather="check" class="mr-3"></i>Message envoyé !';
+                submitBtn.classList.remove('bg-green-600', 'hover:bg-green-700');
+                submitBtn.classList.add('bg-green-500');
+                
+                setTimeout(() => {
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.disabled = false;
+                    submitBtn.classList.remove('bg-green-500');
+                    submitBtn.classList.add('bg-green-600', 'hover:bg-green-700');
+                    this.reset();
+                }, 2000);
+            }, 1500);
+        });
+    </script>
+</body>
+</html>

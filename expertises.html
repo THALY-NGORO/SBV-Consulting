@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Expertises - SBV Consulting</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        .hero-bg {
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.9) 0%, rgba(5, 150, 105, 0.9) 100%);
+        }
+        .nav-link:hover {
+            box-shadow: 0 4px 6px -1px rgba(5, 150, 105, 0.3), 0 2px 4px -1px rgba(5, 150, 105, 0.1);
+        }
+        .service-card {
+            transition: all 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <img src="img/logo.png" alt="SBV Consulting Logo" class="h-12 w-auto">
+                    <span class="ml-3 text-xl font-bold text-green-600">SBV Consulting</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="index.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">Accueil</a>
+                        <a href="apropos.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">À propos</a>
+                        <a href="expertises.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-green-600 bg-green-50">Expertises</a>
+                        <a href="clients.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">Clients</a>
+                        <a href="realisations.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">Réalisations</a>
+                        <a href="contact.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">Contact</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-600 hover:text-green-600 hover:bg-green-50 focus:outline-none" aria-label="Ouvrir le menu de navigation" title="Menu">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="relative text-white overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="img/baniere3.jpg" alt="Nos Expertises - SBV Consulting" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-green-900 bg-opacity-70"></div>
+        </div>
+        <div class="relative z-10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+                <div class="text-center">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6">Nos Expertises</h1>
+                    <p class="text-xl mb-8 max-w-3xl mx-auto">
+                        Des services détaillés pour accompagner vos projets énergétiques et environnementaux
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Overview -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Quatre Domaines d'Excellence</h2>
+            <div class="w-20 h-1 bg-green-500 mx-auto mb-6"></div>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                SBV Consulting vous accompagne dans tous vos projets énergétiques et environnementaux avec une expertise reconnue et des solutions sur mesure.
+            </p>
+        </div>
+        
+        <div class="grid md:grid-cols-2 gap-12">
+            <!-- Études diverses -->
+            <div class="service-card bg-white p-8 rounded-xl shadow-lg border border-gray-100">
+                <div class="h-48 overflow-hidden">
+                    <img src="img/baniere1.jpg" alt="Etudes Diverses - SBV Consulting" class="w-full h-full object-cover">
+                </div>
+                <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mb-8 -mt-16 relative z-10 mx-auto border-4 border-white">
+                    <i data-feather="search" class="text-blue-600 w-10 h-10"></i>
+                </div>
+                <h3 class="text-3xl font-bold mb-6">🔍 Études Diverses</h3>
+                <p class="text-gray-600 mb-8 text-lg">
+                    Nos experts réalisent des analyses approfondies et des diagnostics précis pour éclairer vos décisions stratégiques.
+                </p>
+                
+                <div class="space-y-6">
+                    <div class="border-l-4 border-blue-500 pl-6">
+                        <h4 class="font-semibold text-lg mb-2">Analyse & Diagnostic</h4>
+                        <p class="text-gray-600">Analyse complète, diagnostic technique et rédaction de préconisations dans les domaines de l'énergie, des mines et de l'industrie.</p>
+                    </div>
+                    
+                    <div class="border-l-4 border-blue-500 pl-6">
+                        <h4 class="font-semibold text-lg mb-2">Études d'Impact Environnemental</h4>
+                        <p class="text-gray-600">Évaluation complète des impacts environnementaux et sociaux de vos projets avec recommandations de mitigation.</p>
+                    </div>
+                    
+                    <div class="border-l-4 border-blue-500 pl-6">
+                        <h4 class="font-semibold text-lg mb-2">Audits Énergétiques</h4>
+                        <p class="text-gray-600">Audits énergétiques détaillés avec identification des gisements d'économie et plans d'optimisation.</p>
+                    </div>
+                </div>
+                
+                <div class="mt-8 pt-6 border-t border-gray-200">
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm font-medium text-blue-600">Secteurs d'intervention</span>
+                        <div class="flex space-x-2">
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs rounded-full">Énergie</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs rounded-full">Mines</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs rounded-full">Industrie</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Formation -->
+            <div class="service-card bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden">
+                <div class="h-48 overflow-hidden">
+                    <img src="img/formation.202d5ceb.jpg" alt="Formation - SBV Consulting" class="w-full h-full object-cover">
+                </div>
+                <div class="p-8">
+                    <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mb-8 -mt-16 relative z-10 mx-auto border-4 border-white">
+                        <i data-feather="book-open" class="text-green-600 w-10 h-10"></i>
+                    </div>
+                <h3 class="text-3xl font-bold mb-6">🎓 Formation</h3>
+                <p class="text-gray-600 mb-8 text-lg">
+                    Développement des compétences et accompagnement vers l'excellence opérationnelle de vos équipes.
+                </p>
+                
+                <div class="space-y-6">
+                    <div class="border-l-4 border-green-500 pl-6">
+                        <h4 class="font-semibold text-lg mb-2">Responsabilité Sociétale des Entreprises (RSE)</h4>
+                        <p class="text-gray-600">Accompagnement complet dans la mise en place et le suivi de votre démarche RSE.</p>
+                    </div>
+                    
+                    <div class="border-l-4 border-green-500 pl-6">
+                        <h4 class="font-semibold text-lg mb-2">Normes QHSE</h4>
+                        <p class="text-gray-600">Sensibilisation et formation aux normes Qualité, Hygiène, Sécurité et Environnement.</p>
+                    </div>
+                    
+                    <div class="border-l-4 border-green-500 pl-6">
+                        <h4 class="font-semibold text-lg mb-2">Coaching & Développement Personnel</h4>
+                        <p class="text-gray-600">Accompagnement personnalisé pour l'atteinte des objectifs et le développement du leadership.</p>
+                    </div>
+                </div>
+                
+                <div class="mt-8 pt-6 border-t border-gray-200">
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm font-medium text-green-600">Formats disponibles</span>
+                        <div class="flex space-x-2">
+                            <span class="px-3 py-1 bg-green-100 text-green-800 text-xs rounded-full">Présentiel</span>
+                            <span class="px-3 py-1 bg-green-100 text-green-800 text-xs rounded-full">E-learning</span>
+                            <span class="px-3 py-1 bg-green-100 text-green-800 text-xs rounded-full">Coaching</span>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+            <!-- Lobbying & Assistance -->
+            <div class="service-card bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden">
+                <div class="h-48 overflow-hidden">
+                    <img src="img/handshake_lobby.5c6cda63.jpg" alt="Lobbying & Assistance - SBV Consulting" class="w-full h-full object-cover">
+                </div>
+                <div class="p-8">
+                    <div class="w-20 h-20 bg-purple-100 rounded-full flex items-center justify-center mb-8 -mt-16 relative z-10 mx-auto border-4 border-white">
+                        <i data-feather="briefcase" class="text-purple-600 w-10 h-10"></i>
+                    </div>
+                <h3 class="text-3xl font-bold mb-6">🏛️ Lobbying & Assistance</h3>
+                <p class="text-gray-600 mb-8 text-lg">
+                    Facilitation et accompagnement dans vos relations avec les administrations et institutions.
+                </p>
+                
+                <div class="space-y-6">
+                    <div class="border-l-4 border-purple-500 pl-6">
+                        <h4 class="font-semibold text-lg mb-2">Démarches Administratives</h4>
+                        <p class="text-gray-600">Accompagnement complet dans vos démarches administratives et réglementaires.</p>
+                    </div>
+                    
+                    <div class="border-l-4 border-purple-500 pl-6">
+                        <h4 class="font-semibold text-lg mb-2">Facilitation Institutionnelle</h4>
+                        <p class="text-gray-600">Facilitation auprès des administrations locales et nationales pour vos projets.</p>
+                    </div>
+                    
+                    <div class="border-l-4 border-purple-500 pl-6">
+                        <h4 class="font-semibold text-lg mb-2">Conseil Stratégique</h4>
+                        <p class="text-gray-600">Conseil stratégique et réglementaire pour optimiser vos relations institutionnelles.</p>
+                    </div>
+                </div>
+                
+                <div class="mt-8 pt-6 border-t border-gray-200">
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm font-medium text-purple-600">Domaines d'intervention</span>
+                        <div class="flex space-x-2">
+                            <span class="px-3 py-1 bg-purple-100 text-purple-800 text-xs rounded-full">Réglementaire</span>
+                            <span class="px-3 py-1 bg-purple-100 text-purple-800 text-xs rounded-full">Institutionnel</span>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+            <!-- Communication -->
+            <div class="service-card bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden">
+                <div class="h-48 overflow-hidden">
+                    <img src="img/communication.fe980cc9.png" alt="Communication - SBV Consulting" class="w-full h-full object-cover">
+                </div>
+                <div class="p-8">
+                    <div class="w-20 h-20 bg-orange-100 rounded-full flex items-center justify-center mb-8 -mt-16 relative z-10 mx-auto border-4 border-white">
+                        <i data-feather="megaphone" class="text-orange-600 w-10 h-10"></i>
+                    </div>
+                <h3 class="text-3xl font-bold mb-6">📢 Communication</h3>
+                <p class="text-gray-600 mb-8 text-lg">
+                    Stratégies de communication pour valoriser votre image et vos actions.
+                </p>
+                
+                <div class="space-y-6">
+                    <div class="border-l-4 border-orange-500 pl-6">
+                        <h4 class="font-semibold text-lg mb-2">Communication d'Entreprise</h4>
+                        <p class="text-gray-600">Développement de stratégies de communication d'entreprise et institutionnelle.</p>
+                    </div>
+                    
+                    <div class="border-l-4 border-orange-500 pl-6">
+                        <h4 class="font-semibold text-lg mb-2">Culture & Patrimoine</h4>
+                        <p class="text-gray-600">Valorisation du patrimoine culturel et des traditions locales dans vos projets.</p>
+                    </div>
+                    
+                    <div class="border-l-4 border-orange-500 pl-6">
+                        <h4 class="font-semibold text-lg mb-2">Conférences Thématiques</h4>
+                        <p class="text-gray-600">Organisation de conférences et événements sur les enjeux énergétiques et environnementaux.</p>
+                    </div>
+                </div>
+                
+                <div class="mt-8 pt-6 border-t border-gray-200">
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm font-medium text-orange-600">Supports disponibles</span>
+                        <div class="flex space-x-2">
+                            <span class="px-3 py-1 bg-orange-100 text-orange-800 text-xs rounded-full">Digital</span>
+                            <span class="px-3 py-1 bg-orange-100 text-orange-800 text-xs rounded-full">Print</span>
+                            <span class="px-3 py-1 bg-orange-100 text-orange-800 text-xs rounded-full">Événementiel</span>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Process Section -->
+    <div class="bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Notre Processus d'Accompagnement</h2>
+                <div class="w-20 h-1 bg-green-500 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600">Une méthodologie éprouvée en 4 étapes</p>
+            </div>
+            
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-green-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">1</div>
+                    <h3 class="text-xl font-bold mb-3">Analyse</h3>
+                    <p class="text-gray-600">Diagnostic approfondi de vos besoins et contraintes</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-green-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">2</div>
+                    <h3 class="text-xl font-bold mb-3">Conception</h3>
+                    <p class="text-gray-600">Élaboration de solutions personnalisées et adaptées</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-green-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">3</div>
+                    <h3 class="text-xl font-bold mb-3">Mise en œuvre</h3>
+                    <p class="text-gray-600">Accompagnement dans l'implémentation des recommandations</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-green-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">4</div>
+                    <h3 class="text-xl font-bold mb-3">Suivi</h3>
+                    <p class="text-gray-600">Évaluation des résultats et amélioration continue</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="bg-green-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
+            <h2 class="text-3xl font-bold mb-6">Prêt à démarrer votre projet ?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">
+                Nos experts sont à votre disposition pour étudier vos besoins et vous proposer des solutions sur mesure.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="bg-white text-green-600 px-8 py-4 rounded-lg font-medium text-lg hover:bg-gray-100 transition duration-300 inline-flex items-center justify-center">
+                    <i data-feather="phone" class="mr-2"></i>
+                    Demander un devis
+                </a>
+                <a href="realisations.html" class="border-2 border-white text-white px-8 py-4 rounded-lg font-medium text-lg hover:bg-white hover:text-green-600 transition duration-300 inline-flex items-center justify-center">
+                    <i data-feather="eye" class="mr-2"></i>
+                    Voir nos réalisations
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">SBV Consulting</h3>
+                    <p class="text-gray-400">Cabinet privé national spécialisé dans l'Énergie & l'Environnement.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Navigation</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white">Accueil</a></li>
+                        <li><a href="apropos.html" class="text-gray-400 hover:text-white">À propos</a></li>
+                        <li><a href="expertises.html" class="text-gray-400 hover:text-white">Expertises</a></li>
+                        <li><a href="clients.html" class="text-gray-400 hover:text-white">Clients</a></li>
+                        <li><a href="realisations.html" class="text-gray-400 hover:text-white">Réalisations</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Services</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Études d'impact</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Formation</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Lobbying</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Communication</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Réseaux sociaux</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white" title="Facebook">
+                            <i data-feather="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white" title="Twitter">
+                            <i data-feather="twitter" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white" title="LinkedIn">
+                            <i data-feather="linkedin" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white" title="Instagram">
+                            <i data-feather="instagram" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>© 2023 SBV Consulting. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>

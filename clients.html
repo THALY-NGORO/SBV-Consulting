@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Clients - SBV Consulting</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        .hero-bg {
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.9) 0%, rgba(5, 150, 105, 0.9) 100%);
+        }
+        .nav-link:hover {
+            box-shadow: 0 4px 6px -1px rgba(5, 150, 105, 0.3), 0 2px 4px -1px rgba(5, 150, 105, 0.1);
+        }
+        .client-card {
+            transition: all 0.3s ease;
+        }
+        .client-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <img src="img/logo.png" alt="SBV Consulting Logo" class="h-12 w-auto">
+                    <span class="ml-3 text-xl font-bold text-green-600">SBV Consulting</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="index.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">Accueil</a>
+                        <a href="apropos.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">À propos</a>
+                        <a href="expertises.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">Expertises</a>
+                        <a href="clients.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-green-600 bg-green-50">Clients</a>
+                        <a href="realisations.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">Réalisations</a>
+                        <a href="contact.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">Contact</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-600 hover:text-green-600 hover:bg-green-50 focus:outline-none" aria-label="Ouvrir le menu de navigation" title="Menu">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="relative text-white overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="img/clients_rect.00a012fb.png" alt="Nos Clients & Partenaires - SBV Consulting" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-green-900 bg-opacity-70"></div>
+        </div>
+        <div class="relative z-10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+                <div class="text-center">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6">Nos Clients & Partenaires</h1>
+                    <p class="text-xl mb-8 max-w-3xl mx-auto">
+                        Découvrez les entreprises et institutions qui nous font confiance pour leurs projets énergétiques et environnementaux
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Clients Section -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+        <!-- Secteur Énergétique -->
+        <div class="mb-16">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Secteur Énergétique</h2>
+                <div class="w-20 h-1 bg-green-500 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="client-card bg-white p-8 rounded-xl shadow-md text-center">
+                    <div class="w-20 h-20 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="zap" class="text-red-600 w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">TotalEnergies</h3>
+                    <p class="text-gray-600 mb-4">Partenariat stratégique dans l'exploration pétrolière offshore</p>
+                    <div class="text-sm text-green-600 font-medium">Partenaire depuis 2018</div>
+                </div>
+                
+                <div class="client-card bg-white p-8 rounded-xl shadow-md text-center">
+                    <div class="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="droplet" class="text-blue-600 w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">SNPC</h3>
+                    <p class="text-gray-600 mb-4">Société Nationale des Pétroles du Congo - Formation QHSE et audits énergétiques</p>
+                    <div class="text-sm text-green-600 font-medium">Partenaire depuis 2017</div>
+                </div>
+                
+                <div class="client-card bg-white p-8 rounded-xl shadow-md text-center">
+                    <div class="w-20 h-20 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="layers" class="text-orange-600 w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">PetroCongo</h3>
+                    <p class="text-gray-600 mb-4">Accompagnement dans les projets pétroliers et études d'impact</p>
+                    <div class="text-sm text-green-600 font-medium">Partenaire depuis 2019</div>
+                </div>
+                
+                <div class="client-card bg-white p-8 rounded-xl shadow-md text-center">
+                    <div class="w-20 h-20 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="eye" class="text-purple-600 w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Horus</h3>
+                    <p class="text-gray-600 mb-4">Solutions énergétiques et consulting technique spécialisé</p>
+                    <div class="text-sm text-green-600 font-medium">Partenaire depuis 2020</div>
+                </div>
+                
+                <div class="client-card bg-white p-8 rounded-xl shadow-md text-center">
+                    <div class="w-20 h-20 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="globe" class="text-indigo-600 w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Groupe AOGC</h3>
+                    <p class="text-gray-600 mb-4">Partenariat dans les projets Oil & Gas et développement énergétique</p>
+                    <div class="text-sm text-green-600 font-medium">Partenaire depuis 2019</div>
+                </div>
+                
+                <div class="client-card bg-white p-8 rounded-xl shadow-md text-center">
+                    <div class="w-20 h-20 bg-teal-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="activity" class="text-teal-600 w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Hemla E&P Congo</h3>
+                    <p class="text-gray-600 mb-4">Exploration & Production - Études environnementales et formation</p>
+                    <div class="text-sm text-green-600 font-medium">Partenaire depuis 2021</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Secteur Industriel & Services -->
+        <div class="mb-16">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Secteur Industriel & Services</h2>
+                <div class="w-20 h-1 bg-green-500 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="client-card bg-white p-8 rounded-xl shadow-md text-center">
+                    <div class="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="briefcase" class="text-blue-600 w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Deloitte</h3>
+                    <p class="text-gray-600 mb-4">Partenariat en audit et conseil stratégique</p>
+                    <div class="text-sm text-green-600 font-medium">Partenaire depuis 2020</div>
+                </div>
+                
+                <div class="client-card bg-white p-8 rounded-xl shadow-md text-center">
+                    <div class="w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="radio" class="text-yellow-600 w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">ARPCE</h3>
+                    <p class="text-gray-600 mb-4">Agence de Régulation des Postes et des Communications Électroniques</p>
+                    <div class="text-sm text-green-600 font-medium">Partenaire depuis 2021</div>
+                </div>
+                
+                <div class="client-card bg-white p-8 rounded-xl shadow-md text-center">
+                    <div class="w-20 h-20 bg-gray-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="smartphone" class="text-gray-600 w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Helios Towers Africa</h3>
+                    <p class="text-gray-600 mb-4">Solutions d'infrastructure télécommunications et énergie</p>
+                    <div class="text-sm text-green-600 font-medium">Partenaire depuis 2022</div>
+                </div>
+                
+                <div class="client-card bg-white p-8 rounded-xl shadow-md text-center">
+                    <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="trending-up" class="text-green-600 w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">WiningWait</h3>
+                    <p class="text-gray-600 mb-4">Solutions innovantes et développement durable</p>
+                    <div class="text-sm text-green-600 font-medium">Partenaire depuis 2021</div>
+                </div>
+                
+                <div class="client-card bg-white p-8 rounded-xl shadow-md text-center">
+                    <div class="w-20 h-20 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="tv" class="text-purple-600 w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">GVA Congo</h3>
+                    <p class="text-gray-600 mb-4">Group Vivendi Africa Congo - Médias et communication</p>
+                    <div class="text-sm text-green-600 font-medium">Partenaire depuis 2020</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Institutions & Gouvernement -->
+        <div class="mb-16">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Institutions & Gouvernement</h2>
+                <div class="w-20 h-1 bg-green-500 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="client-card bg-white p-8 rounded-xl shadow-md text-center">
+                    <div class="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="heart" class="text-blue-600 w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">AFD</h3>
+                    <p class="text-gray-600 mb-4">Agence Française de Développement - Projets de développement durable</p>
+                    <div class="text-sm text-green-600 font-medium">Partenaire depuis 2019</div>
+                </div>
+                
+                <div class="client-card bg-white p-8 rounded-xl shadow-md text-center">
+                    <div class="w-20 h-20 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="book" class="text-red-600 w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Institut Français du Congo</h3>
+                    <p class="text-gray-600 mb-4">Partenariat culturel et éducatif, programmes de formation</p>
+                    <div class="text-sm text-green-600 font-medium">Partenaire depuis 2020</div>
+                </div>
+                
+                <div class="client-card bg-white p-8 rounded-xl shadow-md text-center">
+                    <div class="w-20 h-20 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="users" class="text-indigo-600 w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Chambre de Commerce</h3>
+                    <p class="text-gray-600 mb-4">Formation et accompagnement des entreprises</p>
+                    <div class="text-sm text-green-600 font-medium">Partenaire depuis 2019</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Témoignages -->
+        <div class="bg-gray-50 rounded-2xl p-8 md:p-12">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Ce que disent nos clients</h2>
+                <div class="w-20 h-1 bg-green-500 mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+                            <i data-feather="user" class="text-blue-600"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold">Jean-Pierre Mbemba</h4>
+                            <p class="text-sm text-gray-600">Directeur RSE, Total Énergies Congo</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "SBV Consulting nous accompagne avec professionnalisme dans nos projets d'impact environnemental. Leur expertise technique et leur connaissance du terrain congolais sont remarquables."
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
+                            <i data-feather="user" class="text-green-600"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold">Marie Nkounkou</h4>
+                            <p class="text-sm text-gray-600">Responsable Environnement, Ministère</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "Un partenaire de confiance pour nos politiques environnementales. SBV Consulting allie compétence technique et vision stratégique pour un développement durable."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="bg-green-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
+            <h2 class="text-3xl font-bold mb-6">Rejoignez nos partenaires de confiance</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">
+                Découvrez comment SBV Consulting peut accompagner votre entreprise vers l'excellence énergétique et environnementale.
+            </p>
+            <a href="contact.html" class="bg-white text-green-600 px-8 py-4 rounded-lg font-medium text-lg hover:bg-gray-100 transition duration-300 inline-flex items-center">
+                <i data-feather="arrow-right" class="mr-2"></i>
+                Contactez-nous
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">SBV Consulting</h3>
+                    <p class="text-gray-400">Cabinet privé national spécialisé dans l'Énergie & l'Environnement.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Navigation</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white">Accueil</a></li>
+                        <li><a href="apropos.html" class="text-gray-400 hover:text-white">À propos</a></li>
+                        <li><a href="expertises.html" class="text-gray-400 hover:text-white">Expertises</a></li>
+                        <li><a href="clients.html" class="text-gray-400 hover:text-white">Clients</a></li>
+                        <li><a href="realisations.html" class="text-gray-400 hover:text-white">Réalisations</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Services</h3>
+                    <ul class="space-y-2">
+                        <li><a href="expertises.html" class="text-gray-400 hover:text-white">Études d'impact</a></li>
+                        <li><a href="expertises.html" class="text-gray-400 hover:text-white">Formation</a></li>
+                        <li><a href="expertises.html" class="text-gray-400 hover:text-white">Lobbying</a></li>
+                        <li><a href="expertises.html" class="text-gray-400 hover:text-white">Communication</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Réseaux sociaux</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white" title="Suivez-nous sur Facebook" aria-label="Facebook">
+                            <i data-feather="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white" title="Suivez-nous sur Twitter" aria-label="Twitter">
+                            <i data-feather="twitter" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white" title="Suivez-nous sur LinkedIn" aria-label="LinkedIn">
+                            <i data-feather="linkedin" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white" title="Suivez-nous sur Instagram" aria-label="Instagram">
+                            <i data-feather="instagram" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>© 2023 SBV Consulting. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>

@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Réalisations - SBV Consulting</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        .hero-bg {
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.9) 0%, rgba(5, 150, 105, 0.9) 100%);
+        }
+        .nav-link:hover {
+            box-shadow: 0 4px 6px -1px rgba(5, 150, 105, 0.3), 0 2px 4px -1px rgba(5, 150, 105, 0.1);
+        }
+        .project-card {
+            transition: all 0.3s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .filter-btn.active {
+            background-color: #059669;
+            color: white;
+        }
+        .project-image {
+            height: 200px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <img src="img/logo.png" alt="SBV Consulting Logo" class="h-12 w-auto">
+                    <span class="ml-3 text-xl font-bold text-green-600">SBV Consulting</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="index.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">Accueil</a>
+                        <a href="apropos.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">À propos</a>
+                        <a href="expertises.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">Expertises</a>
+                        <a href="clients.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">Clients</a>
+                        <a href="realisations.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-green-600 bg-green-50">Réalisations</a>
+                        <a href="contact.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">Contact</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-600 hover:text-green-600 hover:bg-green-50 focus:outline-none" aria-label="Ouvrir le menu de navigation" title="Menu">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-bg text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-bold mb-6">Nos Réalisations</h1>
+                <p class="text-xl mb-8 max-w-3xl mx-auto">
+                    Découvrez nos projets concrets qui transforment le paysage énergétique et environnemental du Congo
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Filter Section -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="flex flex-wrap justify-center gap-4">
+            <button class="filter-btn active px-6 py-3 rounded-full border border-green-600 text-green-600 hover:bg-green-600 hover:text-white transition duration-300" data-filter="all">
+                Tous les projets
+            </button>
+            <button class="filter-btn px-6 py-3 rounded-full border border-green-600 text-green-600 hover:bg-green-600 hover:text-white transition duration-300" data-filter="energie">
+                Énergie
+            </button>
+            <button class="filter-btn px-6 py-3 rounded-full border border-green-600 text-green-600 hover:bg-green-600 hover:text-white transition duration-300" data-filter="environnement">
+                Environnement
+            </button>
+            <button class="filter-btn px-6 py-3 rounded-full border border-green-600 text-green-600 hover:bg-green-600 hover:text-white transition duration-300" data-filter="formation">
+                Formation
+            </button>
+            <button class="filter-btn px-6 py-3 rounded-full border border-green-600 text-green-600 hover:bg-green-600 hover:text-white transition duration-300" data-filter="industrie">
+                Industrie
+            </button>
+        </div>
+    </div>
+
+    <!-- Projects Section -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="projects-grid">
+            
+            <!-- Projet Énergie Solaire -->
+            <div class="project-card bg-white rounded-xl shadow-md overflow-hidden" data-category="energie">
+                <img src="img/earthatnight-lum0.219ed86a.jpg" alt="Projet Solaire" class="w-full project-image">
+                <div class="p-6">
+                    <div class="flex items-center mb-3">
+                        <div class="w-8 h-8 bg-yellow-100 rounded-full flex items-center justify-center mr-3">
+                            <i data-feather="sun" class="text-yellow-600 w-4 h-4"></i>
+                        </div>
+                        <span class="text-sm font-medium text-yellow-600">Énergie Solaire</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Installation Solaire - Hôpital de Pointe-Noire</h3>
+                    <p class="text-gray-600 mb-4">Étude de faisabilité et accompagnement pour l'installation d'un système solaire de 50 kW pour alimenter l'hôpital général.</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">2023</span>
+                        <span class="text-sm font-medium text-green-600">Terminé</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projet Étude d'Impact -->
+            <div class="project-card bg-white rounded-xl shadow-md overflow-hidden" data-category="environnement">
+                <img src="img/arpce_internetsoutenable.28f3f549.png" alt="Étude Environnementale" class="w-full project-image">
+                <div class="p-6">
+                    <div class="flex items-center mb-3">
+                        <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                            <i data-feather="leaf" class="text-green-600 w-4 h-4"></i>
+                        </div>
+                        <span class="text-sm font-medium text-green-600">Environnement</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Étude d'Impact - Projet Pétrolier Offshore</h3>
+                    <p class="text-gray-600 mb-4">Réalisation d'une étude d'impact environnemental et social complète pour un projet d'exploration pétrolière en mer.</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">2022</span>
+                        <span class="text-sm font-medium text-green-600">Terminé</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projet Formation RSE -->
+            <div class="project-card bg-white rounded-xl shadow-md overflow-hidden" data-category="formation">
+                <img src="img/formation.202d5ceb.jpg" alt="Formation RSE" class="w-full project-image">
+                <div class="p-6">
+                    <div class="flex items-center mb-3">
+                        <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center mr-3">
+                            <i data-feather="users" class="text-blue-600 w-4 h-4"></i>
+                        </div>
+                        <span class="text-sm font-medium text-blue-600">Formation</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Formation RSE - Entreprises Locales</h3>
+                    <p class="text-gray-600 mb-4">Programme de formation de 6 mois sur la Responsabilité Sociétale des Entreprises pour 25 entreprises congolaises.</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">2023</span>
+                        <span class="text-sm font-medium text-orange-600">En cours</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projet Biomasse -->
+            <div class="project-card bg-white rounded-xl shadow-md overflow-hidden" data-category="energie">
+                <img src="img/cieh5_montage.d893f188.png" alt="Projet Biomasse" class="w-full project-image">
+                <div class="p-6">
+                    <div class="flex items-center mb-3">
+                        <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                            <i data-feather="leaf" class="text-green-600 w-4 h-4"></i>
+                        </div>
+                        <span class="text-sm font-medium text-green-600">Biomasse</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Valorisation Déchets Agricoles - Coopérative</h3>
+                    <p class="text-gray-600 mb-4">Étude et mise en place d'une unité de valorisation des déchets agricoles en biogaz pour une coopérative de 200 agriculteurs.</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">2022</span>
+                        <span class="text-sm font-medium text-green-600">Terminé</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projet Audit Énergétique -->
+            <div class="project-card bg-white rounded-xl shadow-md overflow-hidden" data-category="industrie">
+                <img src="img/dgsbv_dgxoil.01ed5a09.jpg" alt="Audit Énergétique" class="w-full project-image">
+                <div class="p-6">
+                    <div class="flex items-center mb-3">
+                        <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-3">
+                            <i data-feather="bar-chart" class="text-purple-600 w-4 h-4"></i>
+                        </div>
+                        <span class="text-sm font-medium text-purple-600">Industrie</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Audit Énergétique - Complexe Industriel</h3>
+                    <p class="text-gray-600 mb-4">Audit énergétique complet d'un complexe industriel avec recommandations d'optimisation énergétique et réduction de 30% des coûts.</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">2023</span>
+                        <span class="text-sm font-medium text-green-600">Terminé</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projet Formation QHSE -->
+            <div class="project-card bg-white rounded-xl shadow-md overflow-hidden" data-category="formation">
+                <img src="img/hydrocarbure_conference.96ffda88.jpg" alt="Formation QHSE" class="w-full project-image">
+                <div class="p-6">
+                    <div class="flex items-center mb-3">
+                        <div class="w-8 h-8 bg-red-100 rounded-full flex items-center justify-center mr-3">
+                            <i data-feather="shield" class="text-red-600 w-4 h-4"></i>
+                        </div>
+                        <span class="text-sm font-medium text-red-600">Formation QHSE</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Certification QHSE - Secteur Pétrolier</h3>
+                    <p class="text-gray-600 mb-4">Formation et certification de 150 techniciens du secteur pétrolier aux normes QHSE internationales.</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">2022-2023</span>
+                        <span class="text-sm font-medium text-green-600">Terminé</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projet Parc Éolien -->
+            <div class="project-card bg-white rounded-xl shadow-md overflow-hidden" data-category="energie">
+                <img src="img/colloque_loango.d47c791c.png" alt="Parc Éolien" class="w-full project-image">
+                <div class="p-6">
+                    <div class="flex items-center mb-3">
+                        <div class="w-8 h-8 bg-cyan-100 rounded-full flex items-center justify-center mr-3">
+                            <i data-feather="wind" class="text-cyan-600 w-4 h-4"></i>
+                        </div>
+                        <span class="text-sm font-medium text-cyan-600">Énergie Éolienne</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Étude de Faisabilité - Parc Éolien Côtier</h3>
+                    <p class="text-gray-600 mb-4">Étude de faisabilité technique et environnementale pour un parc éolien de 20 MW sur la côte atlantique.</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">2023</span>
+                        <span class="text-sm font-medium text-orange-600">En cours</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projet Reforestation -->
+            <div class="project-card bg-white rounded-xl shadow-md overflow-hidden" data-category="environnement">
+                <img src="img/sbv_afd.bdd66f1b.png" alt="Reforestation" class="w-full project-image">
+                <div class="p-6">
+                    <div class="flex items-center mb-3">
+                        <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                            <i data-feather="tree-pine" class="text-green-600 w-4 h-4"></i>
+                        </div>
+                        <span class="text-sm font-medium text-green-600">Reforestation</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Programme de Reforestation - Zone Dégradée</h3>
+                    <p class="text-gray-600 mb-4">Accompagnement d'un programme de reforestation de 500 hectares avec plantation de 50 000 arbres indigènes.</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">2021-2023</span>
+                        <span class="text-sm font-medium text-green-600">Terminé</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projet Coaching -->
+            <div class="project-card bg-white rounded-xl shadow-md overflow-hidden" data-category="formation">
+                <img src="img/femmesausommet.95c6fa61.jpg" alt="Coaching" class="w-full project-image">
+                <div class="p-6">
+                    <div class="flex items-center mb-3">
+                        <div class="w-8 h-8 bg-indigo-100 rounded-full flex items-center justify-center mr-3">
+                            <i data-feather="target" class="text-indigo-600 w-4 h-4"></i>
+                        </div>
+                        <span class="text-sm font-medium text-indigo-600">Coaching</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Coaching Dirigeants - Transition Énergétique</h3>
+                    <p class="text-gray-600 mb-4">Programme de coaching personnalisé pour 20 dirigeants d'entreprises sur la transition énergétique et le leadership durable.</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">2023</span>
+                        <span class="text-sm font-medium text-orange-600">En cours</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Stats Section -->
+    <div class="bg-green-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">Nos Réalisations en Chiffres</h2>
+                <p class="text-xl opacity-90">L'impact concret de notre expertise</p>
+            </div>
+            
+            <div class="grid md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl font-bold mb-2">50+</div>
+                    <p class="text-lg opacity-90">Projets Réalisés</p>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold mb-2">25</div>
+                    <p class="text-lg opacity-90">Entreprises Formées</p>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold mb-2">15 MW</div>
+                    <p class="text-lg opacity-90">Énergie Renouvelable</p>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold mb-2">500 ha</div>
+                    <p class="text-lg opacity-90">Zones Reforestées</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6">Votre projet, notre expertise</h2>
+            <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+                Transformez vos idées en réalisations concrètes avec l'accompagnement de nos experts.
+            </p>
+            <a href="contact.html" class="bg-green-600 text-white px-8 py-4 rounded-lg font-medium text-lg hover:bg-green-700 transition duration-300 inline-flex items-center">
+                <i data-feather="arrow-right" class="mr-2"></i>
+                Démarrer un projet
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">SBV Consulting</h3>
+                    <p class="text-gray-400">Cabinet privé national spécialisé dans l'Énergie & l'Environnement.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Navigation</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white">Accueil</a></li>
+                        <li><a href="apropos.html" class="text-gray-400 hover:text-white">À propos</a></li>
+                        <li><a href="expertises.html" class="text-gray-400 hover:text-white">Expertises</a></li>
+                        <li><a href="clients.html" class="text-gray-400 hover:text-white">Clients</a></li>
+                        <li><a href="realisations.html" class="text-gray-400 hover:text-white">Réalisations</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Services</h3>
+                    <ul class="space-y-2">
+                        <li><a href="expertises.html" class="text-gray-400 hover:text-white">Études d'impact</a></li>
+                        <li><a href="expertises.html" class="text-gray-400 hover:text-white">Formation</a></li>
+                        <li><a href="expertises.html" class="text-gray-400 hover:text-white">Lobbying</a></li>
+                        <li><a href="expertises.html" class="text-gray-400 hover:text-white">Communication</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Réseaux sociaux</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white" title="Suivez-nous sur Facebook" aria-label="Facebook">
+                            <i data-feather="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white" title="Suivez-nous sur Twitter" aria-label="Twitter">
+                            <i data-feather="twitter" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white" title="Suivez-nous sur LinkedIn" aria-label="LinkedIn">
+                            <i data-feather="linkedin" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white" title="Suivez-nous sur Instagram" aria-label="Instagram">
+                            <i data-feather="instagram" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>© 2023 SBV Consulting. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+
+        // Filter functionality
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                button.classList.add('active');
+
+                const filterValue = button.getAttribute('data-filter');
+
+                projectCards.forEach(card => {
+                    if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
