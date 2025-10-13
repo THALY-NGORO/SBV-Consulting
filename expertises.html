@@ -31,7 +31,6 @@
             <div class="flex justify-between h-20 items-center">
                 <div class="flex-shrink-0 flex items-center">
                     <img src="img/logo.png" alt="SBV Consulting Logo" class="h-12 w-auto">
-                    <span class="ml-3 text-xl font-bold text-green-600">SBV Consulting</span>
                 </div>
                 <div class="hidden md:block">
                     <div class="ml-10 flex items-center space-x-8">
@@ -44,10 +43,27 @@
                     </div>
                 </div>
                 <div class="-mr-2 flex md:hidden">
-                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-600 hover:text-green-600 hover:bg-green-50 focus:outline-none" aria-label="Ouvrir le menu de navigation" title="Menu">
-                        <i data-feather="menu"></i>
+                    <button type="button" id="mobile-menu-button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-600 hover:text-green-600 hover:bg-green-50 focus:outline-none" aria-label="Ouvrir le menu de navigation" title="Menu">
+                        <svg id="menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                        <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
                     </button>
                 </div>
+            </div>
+        </div>
+        
+        <!-- Menu mobile -->
+        <div id="mobile-menu" class="md:hidden hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t border-gray-200">
+                <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">Accueil</a>
+                <a href="apropos.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">À propos</a>
+                <a href="expertises.html" class="block px-3 py-2 rounded-md text-base font-medium text-green-600 bg-green-50">Expertises</a>
+                <a href="clients.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">Clients</a>
+                <a href="realisations.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">Réalisations</a>
+                <a href="contact.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:text-green-600 hover:bg-green-50">Contact</a>
             </div>
         </div>
     </nav>
@@ -367,6 +383,61 @@
 
     <script>
         feather.replace();
+        
+        // Navigation mobile
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Mobile nav script loaded');
+            
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('menu-icon');
+            const closeIcon = document.getElementById('close-icon');
+            
+            console.log('Elements found:', {
+                button: !!mobileMenuButton,
+                menu: !!mobileMenu,
+                menuIcon: !!menuIcon,
+                closeIcon: !!closeIcon
+            });
+            
+            if (mobileMenuButton && mobileMenu) {
+                console.log('Setting up mobile menu listeners');
+                
+                mobileMenuButton.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    console.log('Menu button clicked');
+                    
+                    const isHidden = mobileMenu.classList.contains('hidden');
+                    console.log('Menu is hidden:', isHidden);
+                    
+                    if (isHidden) {
+                        // Ouvrir le menu
+                        mobileMenu.classList.remove('hidden');
+                        if (menuIcon) menuIcon.classList.add('hidden');
+                        if (closeIcon) closeIcon.classList.remove('hidden');
+                        console.log('Menu opened');
+                    } else {
+                        // Fermer le menu
+                        mobileMenu.classList.add('hidden');
+                        if (menuIcon) menuIcon.classList.remove('hidden');
+                        if (closeIcon) closeIcon.classList.add('hidden');
+                        console.log('Menu closed');
+                    }
+                });
+                
+                // Fermer le menu quand on clique sur un lien
+                const mobileLinks = mobileMenu.querySelectorAll('a');
+                mobileLinks.forEach(link => {
+                    link.addEventListener('click', function() {
+                        mobileMenu.classList.add('hidden');
+                        if (menuIcon) menuIcon.classList.remove('hidden');
+                        if (closeIcon) closeIcon.classList.add('hidden');
+                    });
+                });
+            } else {
+                console.log('Mobile menu elements not found');
+            }
+        });
     </script>
 </body>
 </html>
